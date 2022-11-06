@@ -16,4 +16,9 @@ The music application gives information regarding song name, artist name as well
 
 Below is a screenshot of testing all the application features.
 ![test1] (https://github.com/ravleen29/Co452_java_apps/blob/main/images/2022-11-06%20(4).png)
-![test2] ()
+![test2] (https://github.com/ravleen29/Co452_java_apps/blob/main/images/2022-11-06%20(3).png)
+
+# Evaluation:
+1. Remove method can be modified and improved.
+2. Input reader could be used to add or remove songs. 
+ 
