@@ -1,10 +1,19 @@
 Welcome to Music App (Musica)
-#Introduction:
+
+# Introduction:
+
 The music application gives information regarding song name, artist name as well as number of times the song has been played.
-#Features:
+
+# Features:
+
 1. Adding a song
 2. Removing a song
 3. Printing a list of songs after removing a song
-4. Printing a list of songs certain number of plays
+4. Printing a list of songs over a certain number of plays
 5. Searching a song by inputting the value of play-count 
-# Below is a screenshot of testing all the application features.
+
+# Testing:
+
+Below is a screenshot of testing all the application features.
+![test1] (https://github.com/ravleen29/Co452_java_apps/blob/main/images/2022-11-06%20(4).png)
+![test2] ()
